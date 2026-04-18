@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Akash Shinde – Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">Akash<span>.</span></a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="hero-greeting">Hi there, I'm</p>
+            <h1 class="hero-name">Akash Shinde</h1>
+            <h2 class="hero-role">
+                <span class="role-text" id="roleText"></span><span class="cursor-blink">|</span>
+            </h2>
+            <p class="hero-intro">
+                Final-year Computer Engineering student passionate about building scalable backend systems
+                and cross-platform mobile apps. I love turning ideas into real, working products.
+            </p>
+            <div class="hero-buttons">
+                <a href="https://github.com/AKASH7577" target="_blank" class="btn btn-primary">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                    </svg>
+                    GitHub
+                </a>
+                <a href="resume.pdf" download class="btn btn-outline">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                        <polyline points="7 10 12 15 17 10" />
+                        <line x1="12" y1="15" x2="12" y2="3" />
+                    </svg>
+                    Download Resume
+                </a>
+                <a href="https://www.linkedin.com/in/akash-shinde" target="_blank" class="btn btn-outline">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z" />
+                        <circle cx="4" cy="4" r="2" />
+                    </svg>
+                    LinkedIn
+                </a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="code-card">
+                <div class="code-card-header">
+                    <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                    <span class="code-card-title">Akash.java</span>
+                </div>
+                <pre class="code-body"><code><span class="kw">public class</span> <span class="cls">Akash</span> {
+
+  <span class="kw">String</span> role = <span class="str">"Backend Developer"</span>;
+  <span class="kw">String</span> mobile = <span class="str">"Flutter Dev"</span>;
+  <span class="kw">String</span> location = <span class="str">"Pune, India"</span>;
+
+  <span class="kw">String[]</span> stack = {
+    <span class="str">"Java"</span>, <span class="str">"Spring Boot"</span>,
+    <span class="str">"Flutter"</span>, <span class="str">"Firebase"</span>,
+    <span class="str">"OpenAI API"</span>
+  };
+
+  <span class="kw">boolean</span> openToFullTime = <span class="bool">true</span>;
+}</code></pre>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">01. About</span>
+                <h2 class="section-title">About Me</h2>
+            </div>
+            <div class="about-grid fade-in">
+                <div class="about-text">
+                    <p>
+                        I'm a <strong>final-year Computer Engineering student</strong> at RMD Sinhgad College of
+                        Engineering, Pune.
+                        I specialize in building secure, scalable backend systems with Java and Spring Boot, and
+                        cross-platform
+                        mobile apps with Flutter.
+                    </p>
+                    <p>
+                        My experience spans REST API design, AI integration using OpenAI, event streaming with Kafka,
+                        Redis caching, and JWT-based authentication. I care deeply about writing clean, maintainable
+                        code
+                        and solving real-world problems.
+                    </p>
+                    <p>
+                        Currently exploring system design and performance optimization. I'm actively looking for
+                        <strong>full-time opportunities</strong> where I can contribute and grow as a developer.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <span class="highlight-num">3+</span>
+                            <span class="highlight-label">Projects Built</span>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="highlight-num">1</span>
+                            <span class="highlight-label">Internship</span>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="highlight-num">3</span>
+                            <span class="highlight-label">Certifications</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-info">
+                    <div class="info-card">
+                        <h3>Quick Info</h3>
+                        <ul class="info-list">
+                            <li><span class="info-label">Name</span><span class="info-value">Akash Arjun Shinde</span>
+                            </li>
+                            <li><span class="info-label">Location</span><span class="info-value">Pune,
+                                    Maharashtra</span></li>
+                            <li><span class="info-label">Degree</span><span class="info-value">B.E. Computer
+                                    Engineering</span></li>
+                            <li><span class="info-label">Graduating</span><span class="info-value">2026</span></li>
+                            <li><span class="info-label">Phone</span><span class="info-value">+91 7410741577</span></li>
+                            <li><span class="info-label">Status</span><span class="info-value status-open">Open to
+                                    Full-Time Roles ✓</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section class="section section-alt" id="skills">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">02. Skills</span>
+                <h2 class="section-title">Technical Skills</h2>
+            </div>
+            <div class="skills-grid fade-in">
+                <div class="skill-group">
+                    <div class="skill-group-header">
+                        <span class="skill-icon">⚙️</span>
+                        <h3>Backend</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="tag">Java</span>
+                        <span class="tag">Spring Boot</span>
+                        <span class="tag">REST APIs</span>
+                        <span class="tag">JWT Auth</span>
+                        <span class="tag">Spring Security</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <div class="skill-group-header">
+                        <span class="skill-icon">📱</span>
+                        <h3>Mobile</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="tag">Flutter</span>
+                        <span class="tag">Dart</span>
+                        <span class="tag">Android</span>
+                        <span class="tag">iOS</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <div class="skill-group-header">
+                        <span class="skill-icon">🗄️</span>
+                        <h3>Databases</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="tag">PostgreSQL</span>
+                        <span class="tag">MongoDB</span>
+                        <span class="tag">Firebase</span>
+                        <span class="tag">Firestore</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <div class="skill-group-header">
+                        <span class="skill-icon">🚀</span>
+                        <h3>Infrastructure</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="tag">Redis</span>
+                        <span class="tag">Kafka</span>
+                        <span class="tag">Docker</span>
+                        <span class="tag">Maven</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <div class="skill-group-header">
+                        <span class="skill-icon">🤖</span>
+                        <h3>AI / APIs</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="tag">OpenAI API</span>
+                        <span class="tag">Prompt Engineering</span>
+                        <span class="tag">REST Integration</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <div class="skill-group-header">
+                        <span class="skill-icon">🛠️</span>
+                        <h3>Tools</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="tag">Git</span>
+                        <span class="tag">GitHub</span>
+                        <span class="tag">Postman</span>
+                        <span class="tag">C++</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section class="section" id="projects">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">03. Projects</span>
+                <h2 class="section-title">Featured Projects</h2>
+            </div>
+            <div class="projects-grid">
+
+                <div class="project-card featured fade-in">
+                    <div class="featured-badge">⭐ Featured</div>
+                    <div class="project-header">
+                        <div class="project-icon">🤖</div>
+                        <div class="project-links">
+                            <a href="https://github.com/AKASH7577" target="_blank" title="GitHub">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">AI-Powered Journal Management System</h3>
+                    <p class="project-desc">
+                        Secure backend combining JWT authentication with AI journaling. REST APIs handle 100–300 test
+                        requests/day.
+                        Integrated OpenAI for real-time sentiment analysis (HAPPY / SAD / ANGRY). Kafka for async
+                        processing;
+                        Redis caching for fast response times.
+                    </p>
+                    <div class="project-stack">
+                        <span class="stack-tag">Spring Boot</span>
+                        <span class="stack-tag">OpenAI API</span>
+                        <span class="stack-tag">PostgreSQL</span>
+                        <span class="stack-tag">Redis</span>
+                        <span class="stack-tag">Kafka</span>
+                        <span class="stack-tag">JWT</span>
+                    </div>
+                </div>
+
+                <div class="project-card fade-in">
+                    <div class="project-header">
+                        <div class="project-icon">🌾</div>
+                        <div class="project-links">
+                            <a href="https://github.com/AKASH7577" target="_blank" title="GitHub">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">AgriMart – E-Commerce Mobile App</h3>
+                    <p class="project-desc">
+                        Cross-platform mobile application built with Flutter supporting 200+ test users.
+                        Real-time product updates via Firestore, secure Firebase Authentication,
+                        and optimized UI with improved data loading performance.
+                    </p>
+                    <div class="project-stack">
+                        <span class="stack-tag">Flutter</span>
+                        <span class="stack-tag">Firebase</span>
+                        <span class="stack-tag">Firestore</span>
+                        <span class="stack-tag">Dart</span>
+                    </div>
+                </div>
+
+                <div class="project-card fade-in">
+                    <div class="project-header">
+                        <div class="project-icon">🧠</div>
+                        <div class="project-links">
+                            <a href="https://github.com/AKASH7577" target="_blank" title="GitHub">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">LifeCompass – Mental Wellness Platform</h3>
+                    <p class="project-desc">
+                        Desktop wellness platform for 100+ test users featuring mood tracking, journaling,
+                        real-time chat, and appointment scheduling. REST-based communication for handling
+                        user data with structured feature design.
+                    </p>
+                    <div class="project-stack">
+                        <span class="stack-tag">JavaFX</span>
+                        <span class="stack-tag">Firebase</span>
+                        <span class="stack-tag">Firestore</span>
+                        <span class="stack-tag">REST APIs</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== EXPERIENCE ========== -->
+    <section class="section section-alt" id="experience">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">04. Experience</span>
+                <h2 class="section-title">Work Experience</h2>
+            </div>
+            <div class="timeline fade-in">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3 class="timeline-company">Incubators Systems Pvt. Ltd.</h3>
+                                <p class="timeline-role">Mobile Application Development Intern</p>
+                            </div>
+                            <span class="timeline-date">Dec 2024 – Jan 2025</span>
+                        </div>
+                        <ul class="timeline-points">
+                            <li>Developed mobile app features using Flutter and Dart</li>
+                            <li>Designed responsive UI components to improve user experience</li>
+                            <li>Integrated Firebase Authentication and real-time Firestore database</li>
+                            <li>Collaborated with the team using Git for version control</li>
+                        </ul>
+                        <div class="timeline-stack">
+                            <span class="tag small">Flutter</span>
+                            <span class="tag small">Dart</span>
+                            <span class="tag small">Firebase</span>
+                            <span class="tag small">Git</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== EDUCATION ========== -->
+    <section class="section" id="education">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">05. Education</span>
+                <h2 class="section-title">Education</h2>
+            </div>
+            <div class="edu-grid fade-in">
+                <div class="edu-card">
+                    <div class="edu-icon">🎓</div>
+                    <div class="edu-info">
+                        <h3>B.E. – Computer Engineering</h3>
+                        <p class="edu-inst">RMD Sinhgad College of Engineering, Pune</p>
+                        <p class="edu-year">2022 – 2026</p>
+                    </div>
+                    <div class="edu-badge">In Progress</div>
+                </div>
+                <div class="edu-card">
+                    <div class="edu-icon">📗</div>
+                    <div class="edu-info">
+                        <h3>HSC – 12th Standard</h3>
+                        <p class="edu-inst">Maharashtra State Board</p>
+                        <p class="edu-year">2021 – 2022</p>
+                    </div>
+                    <div class="edu-badge score">80%</div>
+                </div>
+                <div class="edu-card">
+                    <div class="edu-icon">📘</div>
+                    <div class="edu-info">
+                        <h3>SSC – 10th Standard</h3>
+                        <p class="edu-inst">Maharashtra State Board</p>
+                        <p class="edu-year">2019 – 2020</p>
+                    </div>
+                    <div class="edu-badge score">82.2%</div>
+                </div>
+            </div>
+
+            <div class="certs-section fade-in">
+                <h3 class="certs-title">Certifications & Achievements</h3>
+                <div class="certs-grid">
+                    <div class="cert-card">
+                        <span class="cert-icon">📜</span>
+                        <span>Java + DSA – Data Structures & Algorithms</span>
+                    </div>
+                    <div class="cert-card">
+                        <span class="cert-icon">📜</span>
+                        <span>Flutter Super-X – Mobile App Development</span>
+                    </div>
+                    <div class="cert-card">
+                        <span class="cert-icon">☁️</span>
+                        <span>Microsoft Certified: Azure Fundamentals (AZ-900)</span>
+                    </div>
+                    <div class="cert-card achievement">
+                        <span class="cert-icon">🏆</span>
+                        <span>Winner – "Pratikruti" State-Level Poster Presentation & Art Exhibition</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section section-alt" id="contact">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">06. Contact</span>
+                <h2 class="section-title">Get In Touch</h2>
+            </div>
+            <div class="contact-wrapper fade-in">
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrap">
+                    <p class="contact-intro">
+                        I'm actively looking for <strong>full-time opportunities</strong>. If you have a role, project,
+                        or just want to connect — drop a message below!
+                    </p>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="fname">Your Name</label>
+                            <input type="text" id="fname" placeholder="John Doe" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="femail">Your Email</label>
+                            <input type="email" id="femail" placeholder="john@example.com" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="fmessage">Message</label>
+                            <textarea id="fmessage" rows="5" placeholder="Hi Akash, I'd like to discuss..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary form-btn">
+                            Send Message
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <line x1="22" y1="2" x2="11" y2="13" />
+                                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                            </svg>
+                        </button>
+                        <p class="form-note" id="formNote"></p>
+                    </form>
+                </div>
+
+                <!-- Contact Links -->
+                <div class="contact-links">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                <polyline points="22,6 12,13 2,6" />
+                            </svg>
+                        </div>
+                        <div class="contact-card-text">
+                            <p class="contact-card-label">Email</p>
+                            <p class="contact-card-value">akashshind1275@email.com</p>
+                        </div>
+                        <button class="copy-btn" data-copy="akashshind1275@email.com" title="Copy email">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="9" y="9" width="13" height="13" rx="2" />
+                                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                            </svg>
+                        </button>
+                    </div>
+                    <a href="https://github.com/AKASH7577" target="_blank" class="contact-card">
+                        <div class="contact-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                            </svg>
+                        </div>
+                        <div class="contact-card-text">
+                            <p class="contact-card-label">GitHub</p>
+                            <p class="contact-card-value">github.com/AKASH7577</p>
+                        </div>
+                    </a>
+                    <a href="https://www.linkedin.com/in/akash-shinde" target="_blank" class="contact-card">
+                        <div class="contact-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z" />
+                                <circle cx="4" cy="4" r="2" />
+                            </svg>
+                        </div>
+                        <div class="contact-card-text">
+                            <p class="contact-card-label">LinkedIn</p>
+                            <p class="contact-card-value">linkedin.com/in/akash-shinde</p>
+                        </div>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>Designed & built by <strong>Akash Shinde</strong> · Pune, Maharashtra</p>
+            <p class="footer-sub">© 2025 · Actively seeking full-time opportunities</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to top button -->
+    <button class="scroll-top" id="scrollTop" title="Back to top" aria-label="Scroll to top">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <polyline points="18 15 12 9 6 15" />
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
